@@ -1,0 +1,18 @@
+{
+  "name": "customer-jira-nudge",
+  "private": true,
+  "type": "module",
+  "description": "Personal assistant: nudge the owner to create or update JIRA for external customer Gmail/Slack threads",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "agent-sdk dev"
+  },
+  "dependencies": {
+    "@grok/agent-sdk": "^0.7.8",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "6.0.3"
+  }
+}
